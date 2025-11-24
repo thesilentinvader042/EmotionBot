@@ -1,0 +1,11 @@
+openai-whisper
+transformers
+librosa
+soundfile
+numpy
+scikit-learn>=1.1
+joblib
+gradio
+uvicorn
+sqlalchemy
+pydantic
